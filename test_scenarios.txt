@@ -1,0 +1,9 @@
+Test Scenarios - Login Page
+
+1. Verify login with valid username and password
+2. Verify login with invalid username and password
+3. Verify login with empty username and password
+4. Verify password field is masked
+5. Verify login button is clickable
+6. Verify error message is displayed for wrong credentials
+7. Verify UI of login page (alignment, labels)

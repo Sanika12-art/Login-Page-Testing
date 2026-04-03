@@ -1,0 +1,20 @@
+Bug Report - Login Page
+
+Bug ID: BUG01
+Title: No validation message shown for empty username and password
+Description: When user clicks Login button without entering username and password, no validation message is displayed.
+Steps to Reproduce:
+1. Open login page
+2. Leave username field empty
+3. Leave password field empty
+4. Click Login button
+
+Expected Result:
+System should show validation message like "Username and Password are required"
+
+Actual Result:
+No validation message is shown
+
+Severity: Medium
+Priority: High
+Status: Open

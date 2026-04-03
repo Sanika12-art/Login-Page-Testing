@@ -1,0 +1,8 @@
+TC_ID,Test Case,Steps,Expected Result,Status
+TC01,Verify login with valid username and password,"Enter valid username, Enter valid password, Click Login button",User should login successfully,Pass
+TC02,Verify login with invalid username and password,"Enter invalid username, Enter invalid password, Click Login button",Error message should be displayed,Pass
+TC03,Verify login with empty username and password,"Keep username blank, Keep password blank, Click Login button",Validation message should be displayed,Pass
+TC04,Verify password field is masked,"Enter password in password field",Password should be hidden or masked,Pass
+TC05,Verify login button is clickable,"Open login page, Click Login button",Button should respond to click action,Pass
+TC06,Verify error message for wrong credentials,"Enter wrong username or password, Click Login button",Proper error message should be shown,Pass
+TC07,Verify UI of login page,"Open login page and observe fields, labels, and button",All elements should be properly aligned and visible,Pass
